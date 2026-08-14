@@ -39,7 +39,7 @@ export async function signup(req, res) {
         </p>
         
         <div style="text-align: center; margin: 30px 0;">
-          <a href="http://localhost:5173/verify?token=${verificationToken}" 
+          <a href="${process.env.CLIENT_URL}/verify?token=${verificationToken}"
              style="background-color: #C1440E; color: white; padding: 14px 32px; 
                     text-decoration: none; border-radius: 8px; font-weight: bold; 
                     display: inline-block; font-size: 16px;">
@@ -50,7 +50,7 @@ export async function signup(req, res) {
         <p style="color: #8a7361; font-size: 12px;">
           Or copy this link: <br/>
           <code style="background: #FDF9F2; padding: 8px; border-radius: 4px; word-break: break-all;">
-            http://localhost:5173/verify?token=${verificationToken}
+            ${process.env.CLIENT_URL}/verify?token=${verificationToken}
           </code>
         </p>
         
